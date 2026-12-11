@@ -34,6 +34,7 @@ def main() -> None:
         with os.fdopen(fd, "w", encoding="utf-8", newline="") as tmp:
             tmp.write(LINE)
         os.replace(tmp_name, output_dir / "entry.txt")
+        os.chmod(output_dir / "entry.txt", 0o644)
     except BaseException:
         try:
             os.unlink(tmp_name)
