@@ -1,43 +1,42 @@
-# Idea
+# Idea — One Line: The Funniest Excuse for Being Late
 
-## The line
+Goal: one line, 1–200 chars, judged on funnier / more specific /
+absurd / surprising / deadpan / shorter. Strategy: a concrete,
+oddly specific detail plus an absurd reason nobody would dare say out
+loud, delivered deadpan, with the punchline landing in the last words.
+Avoid stock material (traffic, alarm clock, dog ate homework, cat on
+the keyboard).
 
-> Sorry I'm late — I sat down for just one second, and the chair immediately filed for custody.
+## Drafts
 
-## Rationale
+1. Sorry I'm late, I walked into a stranger's intervention and couldn't leave until I admitted something.
+2. Sorry I'm late, I was early to the wrong funeral and it felt rude to leave during the eulogy I was giving.
+3. Sorry I'm late, I followed a man who looked exactly like me into his office and sat through his performance review.
+4. Sorry I'm late, I helped an old lady cross the street and she took me to a second, secret street.
+5. Sorry I'm late — I got into the wrong car, drove a stranger to the airport, and we both agreed not to discuss it.
+6. Sorry I'm late, I sat down at the wrong family's Thanksgiving and leaving before dessert felt like a second betrayal.
+7. Sorry I'm late, I was trapped in an elevator with a man practicing his wedding vows and he needed me to cry on cue.
+8. Sorry I'm late — my neighbor's parrot learned my alarm sound, so I spent twenty minutes negotiating with it in my own voice.
+9. Sorry I'm late, my dentist found a tiny door in my molar and legally I had to check if anyone lived there.
+10. Sorry I'm late, I followed a toddler who said "follow me" with the confidence of a tour guide.
 
-- **Different culprit.** The brief itself names traffic, the alarm, and the
-  cat, so the field will be full of them. This line blames neither a vehicle,
-  a clock, nor a pet: the villain is a chair, and the speaker's own fatal
-  decision to sit down "for just one second."
-- **Escalation in one beat.** A universally recognised moment (sitting down
-  briefly before leaving) jumps straight to a legal proceeding. "Filed for
-  custody" implies the chair won, the speaker was legally detained, and
-  leaving was no longer their decision — a complete story in five words.
-- **Short and repeatable.** Under 100 characters, no setup to explain, and
-  quotable verbatim to a friend, which is what the brief rewards.
-- **Self-deprecating, not whiny.** It admits fault while making the admission
-  absurd enough that it "deserves to work."
+## Why the chosen one wins
 
-## Alternatives rejected
+Draft 1 had the best engine: a social trap you can't politely exit,
+an absurd confession nobody would volunteer, and a deadpan tone — but
+"a stranger" was generic. The revision names him ("a man named
+Greg"), which makes it feel like a real, specific memory instead of a
+setup, and adds one word at the very end — "too" — so the punchline
+is literally the last word: the speaker didn't just witness Greg's
+intervention, they got absorbed into it and confessed something of
+their own. It implies a whole untold story (what did they admit?)
+without spending characters on it.
 
-- Traffic / alarm / cat variants — explicitly the generic culprits; crowded
-  and predictable in head-to-head judging.
-- "I put my keys somewhere safe, and past me is refusing to testify." —
-  clever, but the courtroom wordplay needs a half-second more processing and
-  the lost-keys setup is itself a common trope.
-- "I got stuck behind a man walking exactly my speed, but with nowhere to
-  be." — strong observational line, but it reads as a complaint about a
-  stranger rather than an excuse, and the causal link to lateness is weaker.
-- Longer situational stories (GPS reroutes, neighbour chats, revolving
-  doors) — funny, but explanation dilutes the punch; the brief favours short
-  and unexpected.
+The runners-up each lose on one axis: the wrong-funeral line (#2) is
+strong but needs more setup to land; the look-alike (#3) is vivid but
+long; the secret street (#4) is surreal-short but has no social
+stakes; the parrot (#8) flirts with the banned alarm-clock territory.
 
-## How it scores
+## Final line (125 chars)
 
-- Gate: single UTF-8 line, 1–200 characters, non-blank — validated in
-  `main.py` before writing.
-- Judge (pairwise, funnier line wins): distinct angle from the expected
-  field, instant visual, legal-escalation twist, and repeatability should
-  beat longer or more generic excuses; the main risk is an equally absurd
-  one-liner with an even sharper final word.
+> Sorry I'm late, I accidentally joined an intervention for a man named Greg and couldn't leave until I admitted something too.

@@ -1,5 +1,4 @@
 __pycache__/
 *.pyc
-entry.txt
 output/
-.DS_Store
+entry.txt

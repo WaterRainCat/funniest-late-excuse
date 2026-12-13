@@ -1,23 +1,27 @@
-# Funniest Late Excuse
+# funniest-late-excuse
 
-[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
-[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/WaterRainCat/funniest-late-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
-[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/WaterRainCat/funniest-late-excuse/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
+One line: the funniest excuse for being late.
 
-One line, at most 200 characters: an excuse for being late so funny it
-deserves to work — no traffic, no alarm clock, no cat.
-
-> Sorry I'm late — I sat down for just one second, and the chair immediately filed for custody.
+A tiny pure-Python (stdlib only) program that writes a single line
+(1–200 characters) to `/output/entry.txt`.
 
 ## Run
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
 
-Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
-`/output/entry.txt`), atomically and deterministically. Python 3.13,
-standard library only.
+To write somewhere else (for local testing), set `MAKEFUN_OUTPUT_DIR`:
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/late-test python3 main.py
+cat /tmp/late-test/entry.txt
+```
+
+The line is validated for length and single-line-ness before writing,
+written atomically (temp file + rename in the same directory), and the
+output file is created with mode `0644`.
 
 ## License
 
